@@ -1,0 +1,17 @@
+[project]
+name = "pricefetcher"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Beliy",email = "beliypozhizni@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiohttp (>=3.13.3,<4.0.0)",
+    "redis (>=7.3.0,<8.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
