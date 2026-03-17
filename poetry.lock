@@ -182,6 +182,22 @@ files = [
 ]
 
 [[package]]
+name = "easy-logging"
+version = "1.0.0"
+description = "Reusable logging setup helper with console and rotating file handlers."
+optional = false
+python-versions = ">=3.10"
+groups = ["main"]
+files = []
+develop = false
+
+[package.source]
+type = "git"
+url = "https://github.com/Beliypozhizni/EasyLogging.git"
+reference = "HEAD"
+resolved_reference = "bfcc6f2dacb79c1be253a4370ca3936e452d2179"
+
+[[package]]
 name = "frozenlist"
 version = "1.8.0"
 description = "A list-like structure which implements collections.abc.MutableSequence"
@@ -790,4 +806,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14"
-content-hash = "6cfef197ae48bdebe2fe54522c33ef330fda369fa8ebbb6bda2c9023cda2246e"
+content-hash = "4cccf89aaa5a63fdcddfa36e875b2c51e3dabdf4c853b971d08a5ca47500d3f0"

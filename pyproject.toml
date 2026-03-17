@@ -9,6 +9,7 @@ requires-python = ">=3.14"
 dependencies = [
     "aiohttp (>=3.13.3,<4.0.0)",
     "redis (>=7.3.0,<8.0.0)",
+    "easy-logging @ git+https://github.com/Beliypozhizni/EasyLogging.git",
 ]
 
 
