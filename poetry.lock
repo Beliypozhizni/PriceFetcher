@@ -194,7 +194,7 @@ develop = false
 [package.source]
 type = "git"
 url = "https://github.com/Beliypozhizni/EasyLogging.git"
-reference = "HEAD"
+reference = "v.1.0.0"
 resolved_reference = "bfcc6f2dacb79c1be253a4370ca3936e452d2179"
 
 [[package]]
@@ -661,6 +661,22 @@ otel = ["opentelemetry-api (>=1.39.1)", "opentelemetry-exporter-otlp-proto-http 
 xxhash = ["xxhash (>=3.6.0,<3.7.0)"]
 
 [[package]]
+name = "spreads-detector-schemas"
+version = "0.1.0"
+description = "Shared quote and spread schemas for microservices."
+optional = false
+python-versions = ">=3.13"
+groups = ["main"]
+files = []
+develop = false
+
+[package.source]
+type = "git"
+url = "https://github.com/Beliypozhizni/SpreadsDetectorSchemas.git"
+reference = "v.0.1.0"
+resolved_reference = "a1c0f4ee92575642ce0e1a7a37dd634c905ccd52"
+
+[[package]]
 name = "yarl"
 version = "1.23.0"
 description = "Yet another URL library"
@@ -806,4 +822,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14"
-content-hash = "4cccf89aaa5a63fdcddfa36e875b2c51e3dabdf4c853b971d08a5ca47500d3f0"
+content-hash = "c323bb0607e9cd23ffdebd1f71a3613cd9d0ba89e352e9e5aa998a2496b8905a"

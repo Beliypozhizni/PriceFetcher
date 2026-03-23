@@ -1,8 +1,7 @@
 from typing import Iterable
 
 import redis.asyncio as redis
-
-from src.schemas import Quote
+from quotes import Quote
 
 
 class QuoteStorage:

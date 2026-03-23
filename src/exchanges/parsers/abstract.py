@@ -2,10 +2,11 @@ from abc import ABC
 from collections.abc import Callable
 from typing import Any
 
+from quotes import now_ms
+
 from src.schemas import CoinInfo
 from src.schemas import CoinPrices
 from src.utils import logger
-from src.utils import now_ms
 
 
 class BaseParser(ABC):
@@ -63,7 +64,7 @@ class BaseParser(ABC):
                     continue
 
                 chain = chain_info.get(keys.get("chain_name"))
-                contract = contract_processor(chain_info.get(keys.get("contract")))
+                contract = contract_processor(chain_info.get(keys.get("contract"))) or "native"
                 is_deposit = chain_info.get(keys.get("deposit_enabled"))
                 is_withdraw = chain_info.get(keys.get("withdraw_enabled"))
 

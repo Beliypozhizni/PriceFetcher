@@ -3,38 +3,16 @@ import time
 from abc import ABC
 from typing import Any
 
+from quotes import Quote
+from quotes import create_quote
+
 from src.exchanges.configs.abstract import ExchangeConfig, EndpointType
 from src.exchanges.parsers.abstract import BaseParser
 from src.schemas import CoinInfo
 from src.schemas import CoinPrices
-from src.schemas import Quote
 from src.quote_storage import QuoteStorage
 from src.utils import HttpClient
 from src.utils import logger
-from src.utils import now_ms
-
-
-def make_quote(
-    asset_id: str,
-    name: str,
-    address: str,
-    network: str,
-    bid: float,
-    ask: float,
-    last: float,
-    ts: int,
-) -> Quote:
-    return Quote(
-        asset_id=asset_id,
-        name=name,
-        address=address,
-        network=network,
-        bid=bid,
-        ask=ask,
-        last=last,
-        ts_exchange=ts,
-        ts_written=now_ms(),
-    )
 
 
 class BaseExchange(ABC):
@@ -95,17 +73,18 @@ class BaseExchange(ABC):
                 continue
 
             for info in infos:
-                asset_id = f"{info.contract}:{info.chain}"
+                address = info.contract or "native"
+                asset_id = f"{address}:{info.chain}"
                 quotes.append(
-                    make_quote(
+                    create_quote(
                         asset_id=asset_id,
                         name=info.name,
-                        address=info.contract,
+                        address=address,
                         network=info.chain,
                         bid=price.bid,
                         ask=price.ask,
                         last=price.last,
-                        ts=price.ts,
+                        ts_exchange=price.ts,
                     )
                 )
 
