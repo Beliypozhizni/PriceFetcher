@@ -1,6 +1,6 @@
 [project]
 name = "pricefetcher"
-version = "0.1.0"
+version = "1.0.0"
 description = ""
 authors = [
     {name = "Beliy",email = "beliypozhizni@gmail.com"}
