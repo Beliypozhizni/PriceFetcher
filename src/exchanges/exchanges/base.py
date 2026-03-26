@@ -41,7 +41,9 @@ class BaseExchange(ABC):
 
     async def start(self) -> None:
         if self._is_running:
-            logger.warning("%s: Start was called, but the exchange is already running", self.name)
+            logger.warning(
+                "%s: Start was called, but the exchange is already running", self.name
+            )
             return
 
         self._is_running = True
@@ -84,6 +86,8 @@ class BaseExchange(ABC):
                         bid=price.bid,
                         ask=price.ask,
                         last=price.last,
+                        withdraw_status=info.is_withdraw_enabled,
+                        deposit_status=info.is_deposit_enabled,
                         ts_exchange=price.ts,
                     )
                 )
@@ -104,7 +108,9 @@ class BaseExchange(ABC):
 
             finished_at = time.monotonic()
             duration = finished_at - started_at
-            logger.info("%s: Update cycle completed in %.3f seconds", self.name, duration)
+            logger.info(
+                "%s: Update cycle completed in %.3f seconds", self.name, duration
+            )
 
             next_run += interval_sec
             sleep_for = next_run - time.monotonic()

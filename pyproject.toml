@@ -10,7 +10,7 @@ dependencies = [
     "aiohttp (>=3.13.3,<4.0.0)",
     "redis (>=7.3.0,<8.0.0)",
     "easy-logging @ git+https://github.com/Beliypozhizni/EasyLogging.git@v.1.0.0",
-    "spreads-detector-schemas @ git+https://github.com/Beliypozhizni/SpreadsDetectorSchemas.git@v.0.1.0",
+    "spreads-detector-schemas @ git+https://github.com/Beliypozhizni/SpreadsDetectorSchemas.git@v.1.0.0",
 ]
 
 
