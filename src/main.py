@@ -9,8 +9,8 @@ from src.utils import logger
 
 async def main():
     quote_storage = QuoteStorage()
-    bitget = BitgetClient(quote_storage=quote_storage)
-    kucoin = KuCoinClient(quote_storage=quote_storage)
+    bitget = BitgetClient(quote_storage=quote_storage, update_interval_ms=100)
+    kucoin = KuCoinClient(quote_storage=quote_storage, update_interval_ms=100)
 
     try:
         async with asyncio.TaskGroup() as tg:
