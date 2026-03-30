@@ -1,3 +1,5 @@
+from typing import Any
+
 import aiohttp
 
 from src.utils import logger
@@ -26,12 +28,15 @@ class HttpClient:
     async def __aexit__(self, exc_type, exc_val, exc_tb) -> None:
         await self.close()
 
-    async def get_json(self, endpoint: str, **kwargs) -> dict | None:
-        url = (
-            f"https://{self.base_url}/{endpoint.lstrip('/')}"
-            if self.base_url
-            else endpoint
-        )
+    async def get_json(self, endpoint: str, **kwargs) -> Any | None:
+        if endpoint.startswith(("http://", "https://")):
+            url = endpoint
+        else:
+            url = (
+                f"https://{self.base_url}/{endpoint.lstrip('/')}"
+                if self.base_url
+                else endpoint
+            )
 
         try:
             async with self.session.get(url, **kwargs) as response:

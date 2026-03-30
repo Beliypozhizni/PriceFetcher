@@ -7,7 +7,8 @@ JsonValueProcessor = Callable[[Any], Any]
 
 class EndpointType(StrEnum):
     INFO = "info"
-    PRICES = "prices"
+    PRICES_SPOT = "prices_spot"
+    PRICES_FUTURES = "prices_futures"
 
 
 @dataclass(slots=True, frozen=True)
