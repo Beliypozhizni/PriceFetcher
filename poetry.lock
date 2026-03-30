@@ -830,7 +830,7 @@ xxhash = ["xxhash (>=3.6.0,<3.7.0)"]
 
 [[package]]
 name = "spreads-detector-schemas"
-version = "1.0.0"
+version = "1.0.1"
 description = "Shared quote and spread schemas for microservices."
 optional = false
 python-versions = ">=3.13"
@@ -844,8 +844,8 @@ pydantic = ">=2.12.5,<3.0.0"
 [package.source]
 type = "git"
 url = "https://github.com/Beliypozhizni/SpreadsDetectorSchemas.git"
-reference = "v.1.0.0"
-resolved_reference = "b740658fe4da5796ab8a7579fba0eeec658e0071"
+reference = "v.1.0.1"
+resolved_reference = "2735b0112df8f913db59ca66a14f1ffc7871dc65"
 
 [[package]]
 name = "typing-extensions"
@@ -1020,4 +1020,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14"
-content-hash = "d160286ac745a9e20b19c24c461094aea7a5dbd2a8de326731f0423d5ab62bd5"
+content-hash = "d5943d397dc45be1c1efd1835dc0381ca77eb1b5201958f090a3e17bf0460aa2"
